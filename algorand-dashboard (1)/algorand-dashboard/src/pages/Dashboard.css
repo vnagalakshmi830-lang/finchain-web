@@ -1,0 +1,349 @@
+/* FinChain Dashboard Style */
+.dashboard {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.finchain-header {
+  margin-bottom: 20px;
+}
+
+.finchain-header h1 {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--text-main);
+  margin-bottom: 4px;
+}
+
+.finchain-header p {
+  color: var(--text-muted);
+  font-size: 1.1rem;
+}
+
+.top-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.balance-card {
+  background: var(--gradient-main);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border: none;
+}
+
+.balance-card .card-lbl {
+  font-size: 1rem;
+  opacity: 0.9;
+  margin-bottom: 8px;
+}
+
+.balance-card .card-val {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 16px;
+}
+
+.balance-card .card-sub {
+  font-size: 0.9rem;
+  background: rgba(255, 255, 255, 0.2);
+  align-self: flex-start;
+  padding: 4px 12px;
+  border-radius: 20px;
+}
+
+.stat-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.stat-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.card-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+}
+
+.income-icon {
+  background-color: rgba(11, 196, 114, 0.1);
+  color: var(--success);
+}
+
+.expense-icon {
+  background-color: rgba(255, 82, 123, 0.1);
+  color: var(--danger);
+}
+
+.savings-icon {
+  background-color: rgba(107, 76, 255, 0.1);
+  color: var(--primary);
+}
+
+.card-badge {
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.positive {
+  background-color: rgba(11, 196, 114, 0.1);
+  color: var(--success);
+}
+
+.negative {
+  background-color: rgba(255, 82, 123, 0.1);
+  color: var(--danger);
+}
+
+.stat-card .card-lbl {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  margin-bottom: 4px;
+}
+
+.stat-card .card-val {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+/* Middle Section */
+.middle-section {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+}
+
+.panel-header {
+  margin-bottom: 24px;
+}
+
+.panel-header h3 {
+  font-size: 1.3rem;
+  color: var(--text-main);
+}
+
+.panel-header p {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+/* Recent TX Panel */
+.recent-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.recent-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.recent-item:last-child {
+  border-bottom: none;
+}
+
+.recent-item .tx-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+}
+
+.recent-item .tx-icon.income {
+  background-color: rgba(11, 196, 114, 0.1);
+  color: var(--success);
+}
+.recent-item .tx-icon.expense {
+  background-color: rgba(255, 82, 123, 0.1);
+  color: var(--danger);
+}
+
+.tx-details {
+  flex: 1;
+}
+
+.tx-details h4 {
+  font-size: 1.05rem;
+  color: var(--text-main);
+  margin-bottom: 2px;
+}
+
+.tx-details span {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.tx-amount {
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.text-success { color: var(--success); }
+.text-danger { color: var(--danger); }
+
+/* Bottom Section */
+.bottom-section {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 24px;
+}
+
+.bottom-card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 16px;
+  color: var(--text-main);
+}
+
+/* Budget UI */
+.budget-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.budget-item .b-lbl {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.budget-item .b-lbl span {
+  color: var(--text-muted);
+  font-weight: 400;
+}
+
+.b-bar {
+  width: 100%;
+  height: 8px;
+  background-color: var(--border-color);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.b-fill {
+  height: 100%;
+  border-radius: 4px;
+}
+
+.b-blue { background-color: var(--primary); }
+.b-green { background-color: var(--success); }
+.b-purple { background-color: #a855f7; }
+.b-teal { background-color: #14b8a6; }
+.b-gradient { background: var(--gradient-main); }
+
+/* SVG circular progress mock */
+.circular-progress {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 12px solid var(--success);
+  border-right-color: var(--border-color);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px auto;
+  transform: rotate(-45deg);
+}
+.circular-progress > * {
+  transform: rotate(45deg);
+}
+
+.circular-progress h2 { font-size: 2rem; }
+
+.goal-text { font-weight: 700; text-align: center; }
+.goal-sub { text-align: center; color: var(--text-muted); font-size: 0.9rem; }
+
+/* Upcoming Payments */
+.up-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  background: var(--bg-color);
+  border-radius: 12px;
+  margin-bottom: 12px;
+}
+
+.up-item.alert {
+  background: rgba(255, 82, 123, 0.05);
+  border: 1px solid rgba(255, 82, 123, 0.2);
+}
+
+.up-details h4 { font-size: 1rem; }
+.up-details p { color: var(--text-muted); font-size: 0.85rem; }
+
+.up-amount {
+  margin-left: auto;
+  text-align: right;
+  font-weight: 700;
+}
+.up-promo {
+  display: block;
+  font-size: 0.75rem;
+  color: var(--success);
+}
+
+/* Insights */
+.insight-item {
+  padding: 16px;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+.insight-item.warning { background: #fffbeb; color: #b45309; }
+.insight-item.success { background: #f0fdf4; color: #15803d; }
+.insight-item.info { background: #eff6ff; color: #1d4ed8; }
+
+/* Coupons */
+.coupon-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  border: 1px dashed #f59e0b;
+  border-radius: 12px;
+  background: #fffbeb;
+  margin-bottom: 12px;
+}
+.btn-apply {
+  background: #f59e0b;
+  color: white;
+  border-radius: 20px;
+  padding: 6px 16px;
+  font-weight: 600;
+}
+
+@media (max-width: 1024px) {
+  .middle-section {
+    grid-template-columns: 1fr;
+  }
+}
